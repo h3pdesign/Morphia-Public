@@ -18,7 +18,7 @@ Morphia: Living Art is available for iPhone, with a companion Apple Watch app: h
 
 The app is free to download, with an optional one-time Morphia Studio in-app purchase (€9.99 in Germany, verified against the App Store listing on November 14, 2026). Local prices may vary. Keep pricing, the list of what Studio unlocks, and legal links accurate when updating the site. English and German pages must stay in sync.
 
-Screenshots are the framed App Store screenshots of version 1.2.0 (`assets/screenshots/en` and `assets/screenshots/de`), resized to 660 × 1434 WebP.
+Screenshots are the framed App Store screenshots of version 1.2.0 (`assets/screenshots/en` and `assets/screenshots/de`), resized to 660 × 1434 WebP. Device frames are Apple's official iPhone 17 Pro Max (Deep Blue) product bezel from Apple Design Resources; the hero image is the bezel alone with a transparent background (660 × 1347).
 
 ## Rights
 
